@@ -1,0 +1,1 @@
+It's a pain getting yabai installed, and be careful of OS updates, as that might break some things. It broke workspace navigation for me before. 
