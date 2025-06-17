@@ -1,4 +1,4 @@
-### Partitioning Requirements
+# Partitioning Requirements
 
 You should allocate at minimum **25GB** of space for your new system. The partitioning process varies by current operating system:
 
@@ -12,14 +12,14 @@ You should allocate at minimum **25GB** of space for your new system. The partit
 - May require booting from a Ubuntu live USB for partition modifications
 - Download Ubuntu ISO and create bootable USB with Rufus
 
-### Partition Structure
+# Partition Structure
 
 Create the following essential partitions:
 - `/boot` - Boot partition
 - `/swap` - Swap partition  
 - `/` - Root partition
 
-### Filesystem Options
+# Filesystem Options
 
 Four main filesystem types are available:
 - **Ext4** - Traditional and reliable
